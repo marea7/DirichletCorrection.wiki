@@ -13,7 +13,7 @@ The **DirichletCorrection** package implements bias correction in multivariate D
 
 The primary function in the package is designed to improve the estimation in multivariate Dirichlet regression models.
 
-##### **Function: `dirichlet_correction`**
+##### **Function: `fCoxSnell`**
 
 **Description**: This function calculates improved estimates for multivariate Dirichlet regressions by correcting bias in second-order estimations. It is based on the methodology outlined by Melo et al. (2020).
 
