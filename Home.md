@@ -13,7 +13,7 @@ The **DirichletCorrection** package implements bias correction in multivariate D
 
 The primary function in the package is designed to improve the estimation in multivariate Dirichlet regression models.
 
-##### **Function: `fCoxSnell`**
+##### **Function: `dirichletBiasCorrection`**
 
 **Description**: This function calculates improved estimates for multivariate Dirichlet regressions by correcting bias in second-order estimations. It is based on the methodology outlined by Melo et al. (2020).
 
@@ -25,12 +25,12 @@ The primary function in the package is designed to improve the estimation in mul
 1. **`Betas`**: The values of the **beta matrix without correction**.
 2. **`Erro Padrão`**: The values of the **standard error**.
 3. **`B(θ)`**: The **second-order bias vector** of θ, presented in matrix form.
-4. **`θ_BC`**: The **corrected matrix of θ** (bias-corrected).
+4. **`Betas Corrigidos`**: Matrix with **estimates of the bias correction of θ**. (bias-corrected).
 5. **`Função Score Corrigida`**: The **corrected score function**, derived from the logarithmic likelihood function.
 
 **Usage Example**:
 ```R
-result <- fCoxSnell(X, Y)
+result <- dirichletBiasCorrection(X, Y)
 ```
 
 The output will provide the corrected estimates for the Dirichlet regression model, including the bias-free parameters, their standard errors, the bias vector, and the corrected score function.
