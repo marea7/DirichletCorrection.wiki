@@ -22,11 +22,10 @@ The primary function in the package is designed to improve the estimation in mul
 - **`Y`**: A random **p-vector** that follows a Dirichlet distribution with parameter λ.
 
 **Return**: The function returns a list with the following components:
-1. **`Betas`**: The values of the **beta matrix without correction**.
-2. **`Erro Padrão`**: The values of the **standard error**.
-3. **`B(θ)`**: The **second-order bias vector** of θ, presented in matrix form.
-4. **`Betas Corrigidos`**: Matrix with **estimates of the bias correction of θ**. (bias-corrected).
-5. **`Função Score Corrigida`**: The **corrected score function**, derived from the logarithmic likelihood function.
+1. **`Estimates`**: The values of the **beta matrix without correction**.
+2. **`Standard Errors`**: The values of the **standard error**.
+3. **`Bias B(θ)`**: The **second-order bias vector** of θ, presented in matrix form.
+4. **`Bias-Corrected Estimates`**: Matrix with **estimates of the bias correction of θ**. (bias-corrected).
 
 **Usage Example**:
 ```R
